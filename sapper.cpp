@@ -24,6 +24,7 @@ sf::View getLetterboxView(sf::View view, int windowWidth, int windowHeight) {
 
 int main() {
     sf::RenderWindow window(sf::VideoMode(800, 640), "game", sf::Style::Default);
+	window.setFramerateLimit(30);
     sf::View view(sf::FloatRect(0.0f, 0.0f, 800.0f, 640.0f));
     window.setView(view);
 
